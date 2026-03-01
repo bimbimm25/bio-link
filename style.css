@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    
+    background-color: #030804;
+    color:azure;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "outfit", sans-serif;
+    padding-top: 4rem;
+    gap: 16px;
+}
+
+.bg-text {
+    position: absolute;
+    font-size: 14rem;
+    top: 6rem;
+    text-transform: uppercase;
+    font-weight: 900;
+    -webkit-text-stroke: 2px #072d02;
+    -webkit-text-fill-color: transparent;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    z-index: -1;
+    user-select: none;
+}
+.my-photo {
+    width: 10rem;
+    border-radius: 50%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    object-position: top;
+}
+
+a {
+    color: azure;
+    text-decoration: none;
+}
+
+
+.sosmed i {
+    font-size: 1.5rem;
+    color: #8787A3;
+}
+
+.sosmed i {
+    transition: color 0.3s ease-in-out;
+}
+
+.sosmed-link-tiktok i:hover {
+    color: black;
+    text-shadow: 0 0 2px #FE2C55,  0 0 8px #4af5f0;
+}
+
+.sosmed-link-instagram i:hover {
+    color: #e1306c;
+    text-shadow: 0 0 2px white,  0 0 8px #fe7fda;
+}
+
+.sosmed-link-youtube i:hover {
+    color: #FF0000;
+    text-shadow: 0 0 2px white,  0 0 8px #ff4d4d;
+}
+
+
+.sosmed a:not(:last-child) {
+    margin-right: 1rem;
+}
+
+ul {
+    width: 80%;
+    max-width: 40rem;
+}
+
+ul li {
+    list-style: none;
+}
+
+.link-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2d2d56;
+    padding: 1rem;
+    border-radius: 20px;
+    box-shadow: 8px 10px 0 #0f0f25;
+    border: 2px solid  #2d2d56;
+    transition: border 0.3s ease-in-out;
+}
+
+.link-card:hover {
+    border: 2px solid white;
+}
+
+.link-icon {
+    background-image: linear-gradient(to top, green);
+    padding: 0.5rem;
+    border-radius: 10px;
+    aspect-ratio: 1/1;
+    display: flex;
+    align-items: center;
+}
+
+.link-action {
+    color:#8787A3;
+    cursor: pointer;
+    padding: 12px;
+}
+
+.link-icon-portofolio {
+    background-image: linear-gradient(to top, #345b6e);
+    padding: 0.5rem;
+    border-radius: 10px;
+    aspect-ratio: 1/1;
+    display: flex;
+    align-items: center;
+}
+.link-icon-github {
+    background-image: linear-gradient(to top, #0a1115);
+    padding: 0.5rem;
+    border-radius: 10px;
+    aspect-ratio: 1/1;
+    display: flex;
+    align-items: center;
+}
+
+.copyright {
+    padding: 3rem;
+    padding-bottom: 0;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    color: #8787A3;
+}
+
+
+#toast {
+    width: max-content;
+    position: fixed;
+    top: 5%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+}
+
+.toast-container {
+    background-color: white;
+    color: black;
+    padding: 1rem;
+    margin-top: 1rem;
+    border-radius: 1rem;
+    animation: muncul 300ms ease-in-out;
+}
+
+.toast-gone { 
+     animation: hilang 1s ease-in-out 1s;
+}
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(-4rem);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes hilang {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+    }
+}
